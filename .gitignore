@@ -1,0 +1,6 @@
+airflow.db
+logs/
+miniconda3/
+__pycache__/
+*.pyc
+*.pid
